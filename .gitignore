@@ -1,0 +1,54 @@
+# Working & intermediate profiling artifacts
+work/
+*.tif
+*.tiff
+*.ti3
+*.json
+*.dcp
+
+# Camera RAW and DNG target files
+*.NEF
+*.nef
+*.NRW
+*.nrw
+*.CR2
+*.cr2
+*.CR3
+*.cr3
+*.ARW
+*.arw
+*.SRF
+*.srf
+*.SR2
+*.sr2
+*.RAF
+*.raf
+*.ORF
+*.orf
+*.RW2
+*.rw2
+*.PEF
+*.pef
+*.DNG
+*.dng
+*.RWL
+*.rwl
+*.3FR
+*.3fr
+*.IIQ
+*.iiq
+
+# Bundled third-party profiling binaries (users download their own)
+argyll/
+Argyll_*/
+dcamprof/
+dcamprof-*/
+dcraw/
+dcraw-*/
+*.exe
+*.dll
+
+# Windows & OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
